@@ -1,34 +1,25 @@
-# Ticket: AB#1234
-Describe, in broad terms, what this pull request is achieving
+<!-- Use the same format as commit messages: `<type>: <description>`. Keep it under 72 characters. -->
 
-* [ ] I have reviewed my own code
-* [ ] Any breaking changes or deprecations have been communicated
+Closes XYZ-0000 <!-- Use the coral reference here. -->
 
-## Screenshots
-<!-- (add any necessary screenshots here, remove if not needed) -->
+# Description
+The body must mention the work item code at the top of the PR.
 
-# Related PRs
-<!-- (remove this section if not needed) -->
+# Why
+Explain the **problem** this PR solves, not the solution.
 
-* [Postman PR](https://keyholding.postman.co/workspace/The-Keyholding-Company~6c3de995-cc6d-4283-82d7-b293d92a9c2c/pull-request/PR_UUID)
-* #1234 (for a github PR in this repository)
-* [Repository#1234](https://github.com/TheKeyholdingCompany/repository/pull/1234) (for a github PR in another repository)
+Write enough that a reviewer who hasn't been following the work understands what was broken, slow, risky, or missing — and why it matters.
 
-# Changelog
-<!-- (remove any unneeded sections below) -->
+# What
+Describe the **solution**: what approach was taken and why. For non-trivial changes, explain the key design decisions and trade-offs.
 
-## Fixed
-* Something no longer has a broken behaviour and now correctly does what it's meant to do.
+If the implementation has multiple phases or components, describe how they fit together.
 
-## Added
-* A new feature has been added to the project
+# Changes
 
-## Changed
-* This thing that used to work like this, now works like that
+A concise bullet list of the main files or components changed. Omit for small PRs where the diff is self-explanatory.
 
-## Breaking changes
-* This change will break the behaviour of this thing, so you need to do this other thing to fix it.
+# Test plan
+A checklist of how to verify this PR is correct.
 
-## Followup
-* Identified X issue, see [this issue](https://link-to-issue)
-* Created [tech-debt ticket](https://link-to-issue)
+Add manual smoke test steps for any behaviour that automated tests don't cover.

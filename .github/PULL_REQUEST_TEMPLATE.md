@@ -23,3 +23,9 @@ A concise bullet list of the main files or components changed. Omit for small PR
 A checklist of how to verify this PR is correct.
 
 Add manual smoke test steps for any behaviour that automated tests don't cover.
+
+# Bug cause
+<!-- Bug fixes only. Delete this section for any other PR. -->
+- **What caused it:** <!-- one sentence -->
+- **What change introduced it:** <!-- work item code, PR number, or "Don't know" -->
+- **Why our checks missed it:** <!-- one sentence, or "Don't know" -->
